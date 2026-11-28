@@ -49,7 +49,7 @@ if query:
     st.chat_message("user").markdown(query)
     st.session_state.history.append({"role": "ai", "content": query})
 
-    response = agent.invoke(
+    response = agent.stream(
         {"messages": [{"role": "user", "content": query}]},
         config={"configurable": {"thread_id":"1"}},
         stream_mode="messages"
