@@ -1,0 +1,10 @@
+langchain
+langchain-openai
+dotenv
+langchain-groq
+langchain-google-genai
+streamlit
+langchain-ollama
+cloro
+langchain-cloro
+langgraph
